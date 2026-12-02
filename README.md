@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" width="128" alt="astrbot_plugin_qq_group_history logo">
+</p>
+
 # astrbot_plugin_qq_group_history
 
 给 [AstrBot](https://github.com/AstrBotDevs/AstrBot) 的 LLM 增加一个 `read_qq_group_history` 工具：有人问“昨天群里聊了什么”“某某之前说过什么”“帮我总结一下群聊”时，模型会直接向 QQ 后端取这个群的真实聊天记录，再据此回答。
