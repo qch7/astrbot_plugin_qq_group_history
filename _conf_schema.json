@@ -1,0 +1,14 @@
+{
+  "prompt_hint": {
+    "description": "在系统提示里提醒模型先读群记录",
+    "type": "bool",
+    "hint": "开启后，QQ 群里的每次 LLM 请求都会在系统提示末尾追加一段说明：被问到群里之前聊过什么时，必须先调用 read_qq_group_history，不能用记忆片段代替。关闭后模型仍能看到这个工具，但不会被强提醒。",
+    "default": true
+  },
+  "qq_format_hint": {
+    "description": "在系统提示里提醒模型 QQ 不渲染 Markdown",
+    "type": "bool",
+    "hint": "开启后会追加一句：回复里不要用 ** 加粗、# 标题、表格或代码块。如果你的人格或其他插件已经处理了排版，可以关闭。",
+    "default": true
+  }
+}

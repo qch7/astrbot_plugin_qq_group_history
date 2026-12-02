@@ -1,0 +1,6 @@
+name: astrbot_plugin_qq_group_history
+display_name: QQ 群聊记录
+desc: 给 LLM 一个读取当前 QQ 群聊天记录的工具（经 OneBot v11 get_group_msg_history，支持 NapCat 与 SnowLuma）。
+version: 0.2.0
+author: qch7
+repo: https://github.com/qch7/astrbot_plugin_qq_group_history
